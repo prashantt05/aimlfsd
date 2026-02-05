@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Rohan",
+    "city": "Mumbai",
+    "age": 20
+  },
+  {
+    "id": 2,
+    "name": "Amit",
+    "city": "Delhi",
+    "age": 22
+  },
+  {
+    "id": 3,
+    "name": "Priya",
+    "city": "Bangalore",
+    "age": 19
+  },
+  {
+    "id": 4,
+    "name": "Neha",
+    "city": "Pune",
+    "age": 21
+  },
+  {
+    "id": 5,
+    "name": "Arjun",
+    "city": "Hyderabad",
+    "age": 23
+  },
+  {
+    "id": 6,
+    "name": "Sneha",
+    "city": "Chennai",
+    "age": 20
+  },
+  {
+    "id": 7,
+    "name": "Paglu",
+    "city": "pataNahi",
+    "age": 200
+  }
+]
